@@ -5,7 +5,9 @@ title: "Home"
 I lead a chapter of engineers at UBS and build Java and cloud systems for banking, from design through to production.
 {{< /lead >}}
 
-{{< button href="/experience/" >}}My experience{{< /button >}} &nbsp; {{< button href="/contact/" >}}Get in touch{{< /button >}}
+{{< button href="mailto:sumitgupte@gmail.com" >}}Email me{{< /button >}} &nbsp; {{< button href="https://www.linkedin.com/in/sumit-gupte/" target="_blank" rel="noopener" >}}Connect on LinkedIn{{< /button >}} &nbsp; {{< button href="/Sumit_Gupte_CV.pdf" target="_blank" >}}Download resume{{< /button >}}
+
+**Core skills:** Java · Spring Boot · Spring WebFlux · Azure · AKS · Ansible · Docker · Kubernetes · Oracle
 
 {{< stats >}}
 {{< stat value="14+" label="Years in IT" >}}Since 2012, mostly in banking{{< /stat >}}

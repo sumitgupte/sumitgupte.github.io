@@ -6,6 +6,8 @@ showReadingTime: false
 showWordCount: false
 showPagination: false
 ---
+{{< button href="/Sumit_Gupte_CV.pdf" target="_blank" >}}Download resume{{< /button >}}
+
 ## Work
 
 {{< timeline >}}
