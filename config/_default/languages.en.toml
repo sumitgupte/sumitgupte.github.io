@@ -11,7 +11,10 @@ title = "Sumit Gupte"
 
 [params.author]
   name = "Sumit Gupte"
-  headline = "Your headline goes here"
+  image = "img/author.jpg"
+  headline = "Chapter Lead · Scrum Master · Full Stack Java & Cloud Engineer"
   links = [
+    { email = "mailto:sumitgupte@gmail.com" },
+    { linkedin = "https://www.linkedin.com/in/sumit-gupte/" },
     { github = "https://github.com/sumitgupte" },
   ]
