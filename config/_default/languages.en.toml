@@ -1,0 +1,17 @@
+locale = "en"
+label = "English"
+weight = 1
+title = "Sumit Gupte"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  dateFormat = "2 January 2006"
+  description = "Professional portfolio of Sumit Gupte"
+
+[params.author]
+  name = "Sumit Gupte"
+  headline = "Your headline goes here"
+  links = [
+    { github = "https://github.com/sumitgupte" },
+  ]

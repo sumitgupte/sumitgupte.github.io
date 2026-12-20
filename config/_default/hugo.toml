@@ -1,0 +1,7 @@
+theme = "blowfish"
+baseURL = "https://sumitgupte.github.io/"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
